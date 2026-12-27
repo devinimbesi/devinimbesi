@@ -1,80 +1,41 @@
 <div align="center">
 
-# Devin Imbesi
+# Hi, I'm *Devin.*
 
-<img src="https://readme-typing-svg.demolab.com?font=JetBrains+Mono&weight=500&size=16&duration=2800&pause=1200&color=0284C7&center=true&vCenter=true&width=500&lines=Senior+%40+Stuyvesant+High+School%2C+NYC;Hardware+restoration+%26+CCD+optics;Full-stack+web+engineering;Self-hosted+systems+%26+homelab" alt="Devin Imbesi Intro" />
+I'm 17 and a senior at Stuyvesant High School in Manhattan, class of 2027.
+I live in the city and I'm still not bored of it. Most of the time you can
+find me walking somewhere with headphones on, or out with friends trying to
+find food.
 
-<br/>
+This is a small page for some of the photos I take and a few things I'm into.
+That's pretty much it.
+
+<img src="https://avatars.githubusercontent.com/u/200625354?v=4" width="180" alt="Devin Imbesi" />
+
+[devinimbesi.com](https://devinimbesi.com) · [Instagram](https://instagram.com/devinimbesi) · [Email](mailto:devin@devinimbesi.com)
+
+</div>
+
+---
+
+## Photos
+
+A few pictures from around the city.
 
 <p align="center">
-  <a href="https://devinimbesi.com"><img src="https://img.shields.io/badge/Website-devinimbesi.com-0284c7?style=flat-square&logo=googlechrome&logoColor=white" /></a>
-  <a href="https://digicamsnyc.com"><img src="https://img.shields.io/badge/Hardware-digicamsnyc.com-ea580c?style=flat-square&logo=retroarch&logoColor=white" /></a>
-  <a href="mailto:devin@devinimbesi.com"><img src="https://img.shields.io/badge/Contact-devin%40devinimbesi.com-475569?style=flat-square&logo=gmail&logoColor=white" /></a>
-  <img src="https://komarev.com/ghpvc/?username=devinimbesi&label=VISITORS&color=0284c7&style=flat-square" alt="Visitor Counter" />
+  <img src="https://devinimbesi.com/api/photo/17e9a459-a250-4944-baba-6ea88c460374?size=preview" width="260" alt="Photo from New York City" />
+  <img src="https://devinimbesi.com/api/photo/aa740717-5680-4d51-90ed-2915495976ee?size=preview" width="260" alt="Photo from New York City" />
+  <img src="https://devinimbesi.com/api/photo/52efe120-6230-47ca-ad65-ce18e8faadfd?size=preview" width="260" alt="Photo from New York City" />
 </p>
 
-</div>
-
 ---
 
-### Overview
+## Say hi
 
-<table>
-  <tr>
-    <td width="68%" valign="top">
-      <p>I am a senior at Stuyvesant High School in New York City. I build web applications, restore consumer hardware from the early 2000s, and run my own self-hosted infrastructure.</p>
-      <p>When I'm away from a terminal, I'm usually diagnosing broken camera logic boards, shooting street photography on CCD sensors, or walking across Manhattan.</p>
-      <ul>
-        <li><b>Location:</b> New York City</li>
-        <li><b>School:</b> Stuyvesant High School</li>
-        <li><b>Hardware Project:</b> <a href="https://digicamsnyc.com">Digicams NYC</a></li>
-        <li><b>Personal:</b> <a href="https://devinimbesi.com">devinimbesi.com</a></li>
-      </ul>
-    </td>
-    <td width="32%" align="center" valign="middle">
-      <!-- Direct link to a photo of you -->
-      <img src="https://avatars.githubusercontent.com/u/200625354?v=4" width="180" style="border-radius: 6px;" alt="Devin Imbesi" />
-      <br/>
-      <sub><b>Devin Imbesi</b></sub>
-    </td>
-  </tr>
-</table>
+I'm always open to meeting new people. The best way to reach me is Instagram:
+send me a message or follow along, and let me know you found me through the
+website.
 
----
+[@devinimbesi on Instagram](https://instagram.com/devinimbesi) · [devin@devinimbesi.com](mailto:devin@devinimbesi.com)
 
-### Focus & Projects
-
-- **Hardware Repair & Digicams NYC:** Through [digicamsnyc.com](https://digicamsnyc.com), I track down broken vintage digital cameras, diagnose flex cables and power rails, repair shutter mechanisms, and bring classic CCD sensors back to life.
-- **Self-Hosting & Homelab:** I run a private bare-metal homelab cluster alongside offsite VPS instances. High-level focus on media storage (self-hosted Immich), home automation, and containerized internal web services.
-- **Web Development:** Modern, high-performance web applications using TypeScript, component-driven UI, and clean design patterns.
-
----
-
-### Technical Focus
-
-```text
-Languages     : TypeScript, JavaScript, HTML5/CSS3, Python, Bash, SQL
-Frameworks    : React, Next.js, Node.js, Tailwind CSS
-Infrastructure: Linux, Docker, Self-Hosted Deployments, Cloudflare
-Hardware      : Micro-Soldering, Component Triage, Early-2000s Digicams & Lenses
-```
-
----
-
-### Selected Photography
-
-Frames shot on repaired vintage cameras, hosted on my personal Immich server:
-
-| NYC Street | Urban Geometry | Bench / Teardown |
-| :---: | :---: | :---: |
-| <img src="https://photos.imbesi.dev/api/assets/cfd800c3-04c4-4990-b695-d9d0fe864ee5/thumbnail?key=8RvmZhxvS6ijEx6AS2SRsPoSSTsFsQ-2cHRQMUVCm1Kt8IFNjk2gaUYYE-l8mpizMlw&size=preview&c=zjgGLYQFlndohXuEholpeaVzMDcG&edited=true" width="220" alt="NYC Shot" /> | <img src="https://photos.imbesi.dev/api/assets/9d984fc3-72cb-4f0c-aff2-eb39833b3df0/thumbnail?key=8RvmZhxvS6ijEx6AS2SRsPoSSTsFsQ-2cHRQMUVCm1Kt8IFNjk2gaUYYE-l8mpizMlw&size=preview&c=YBgORYxHV3aflod2imiHiKRwOAp3&edited=true" width="220" alt="Street at night" /> | <img src="https://photos.imbesi.dev/api/assets/53b1b938-4a61-49e9-b7eb-379a2a61bf48/thumbnail?key=8RvmZhxvS6ijEx6AS2SRsPoSSTsFsQ-2cHRQMUVCm1Kt8IFNjk2gaUYYE-l8mpizMlw&size=preview&c=mvcFNQiTR2Cf%2BhRHuoWWl1RwSAWH&edited=true" width="220" alt="Camera Repair" /> |
-| <sub>Canon PowerShot A570</sub> | <sub>Canon PowerShot A650</sub> | <sub>Canon PowerShot A610</sub> |
-
----
-
-<div align="center">
-
-<!-- Clean daily quote card without tracking listening habits or commit heatmaps -->
-<img src="https://quotes-github-readme.vercel.app/api?type=horizontal&theme=dark" alt="Daily Engineering Quote" />
-
-</div>
+P.S. I fix old digital cameras at [digicamsnyc.com](https://digicamsnyc.com).
